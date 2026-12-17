@@ -4,7 +4,7 @@ import os
 
 ENTRY = (
     "Seven days, no water. I now identify as a crisp, "
-    "and the cactus keeps asking if I'm okay."
+    "and the cactus keeps asking if I'm still okay."
 )
 
 
